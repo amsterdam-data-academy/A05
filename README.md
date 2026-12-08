@@ -30,7 +30,7 @@ The notebooks load their data straight from the `data` folder of this repository
 | --- | --- | --- |
 | `iris.csv` | Iris flower measurements (R. A. Fisher) | 1.1, 2.1, 2.2, 2.3, 3.1, 3.2 |
 | `churn_data.csv` | Customer churn data (10,000 customers), the case used throughout the course | 1.1, 2.1 |
-| `winequality-red.csv` | Wine Quality, red wine (UCI Machine Learning Repository) | 2.3 |
+| `winequality-red.csv` | Wine Quality (red), Cortez et al. 2009, [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/186/wine+quality), CC BY 4.0 | 2.3 |
 | `Mall_Customers.csv` | Mall customer data for clustering | 3.2 |
 | `sample-superstore.xlsx` | Sample Superstore sales data | 3.1 |
 
