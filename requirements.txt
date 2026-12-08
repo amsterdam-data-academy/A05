@@ -5,4 +5,3 @@ seaborn
 openpyxl
 scikit-learn
 statsmodels
-tensorflow
